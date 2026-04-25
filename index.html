@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reserva de Citas Médicas</title>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- jQuery UI (datepicker) -->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Enlace css -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container" data-aos="fade-up">
+  <h2>Reserva de Cita Médica</h2>
+
+  <input type="text" id="nombre" placeholder="Nombre del paciente">
+
+  <input type="text" id="fecha" placeholder="Selecciona fecha">
+
+  <select id="hora">
+    <option value="">Selecciona hora</option>
+  </select>
+<h4>Horas disponibles</h4>
+<div id="horasDisponibles"></div>
+  <select id="servicio">
+    <option value="">Tipo de servicio</option>
+    <option>Consulta General</option>
+    <option>Odontología</option>
+    <option>Pediatría</option>
+      <option>Dermatología</option>
+  <option>Cardiología</option>
+  <option>Ginecología</option>
+  <option>Oftalmología</option>
+  <option>Nutrición</option>
+  <option>Psicología</option>
+  </select>
+
+  <button id="reservar">Reservar</button>
+</div>
+
+<div class="container" data-aos="fade-up">
+  <h3>Citas Registradas</h3>
+  <div id="listaCitas"></div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
